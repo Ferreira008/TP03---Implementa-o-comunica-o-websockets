@@ -1,3 +1,32 @@
+## Explorador de CSV com Streamlit
+
+Aplicativo simples para explorar arquivos CSV ou datasets de exemplo (Iris e Tips), com prévia de dados, filtro, histograma e gráfico de dispersão, e opção de download dos dados filtrados.
+
+### Pré-requisitos
+- Python 3.9+
+
+### Instalação
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+### Executar
+```bash
+streamlit run app.py
+```
+
+Abra o link indicado pelo Streamlit (geralmente `http://localhost:8501`).
+
+### Uso
+- Selecione a fonte de dados na barra lateral (CSV ou dataset de exemplo)
+- Opcionalmente aplique um filtro simples por coluna
+- Veja a visão geral, histograma, dispersão e faça download do CSV filtrado
+
+### Observações
+- O separador do CSV é detectado automaticamente entre `,`, `;`, `\t` e `|` (você pode forçar manualmente na barra lateral).
+- Gráficos renderizados com Altair; interação de zoom/pan disponível no gráfico de dispersão.
 JOGO DA MEMÓRIA - DOCUMENTAÇÃO DO PROJETO
 
 Autores:
